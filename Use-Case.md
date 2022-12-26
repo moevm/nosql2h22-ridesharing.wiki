@@ -7,5 +7,6 @@
 6. На странице импорта / экспорта можно выгрузить всю базу данных в тексовом виде, а также наоборот, загрузить.
 7. На странице статистики отображается вся основная информацию о текущем состоянии БД
 # Макет
-[Ссылка на макет](https://drive.google.com/drive/folders/1kKq-HwiBz1UriYHHYfCbk6sRpAvR7yUY?usp=sharing)
-![UseCase](https://user-images.githubusercontent.com/25483308/209579865-e74bba40-3372-422a-a449-cff53fab212f.png)
+
+![UseCase](https://user-images.githubusercontent.com/25483308/209579920-2f293d98-dd9a-4885-8011-903b5d839607.png)
+
