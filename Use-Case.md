@@ -8,4 +8,4 @@
 7. На странице статистики отображается вся основная информацию о текущем состоянии БД
 # Макет
 [Ссылка на макет](https://drive.google.com/drive/folders/1kKq-HwiBz1UriYHHYfCbk6sRpAvR7yUY?usp=sharing)
-![UseCase](https://user-images.githubusercontent.com/64148875/201534158-88c888dd-6822-45bc-b571-d78f99192bb7.svg)
+![UseCase](https://user-images.githubusercontent.com/25483308/209579865-e74bba40-3372-422a-a449-cff53fab212f.png)
